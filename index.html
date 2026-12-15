@@ -1,0 +1,238 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="MODA DISTRICT - Moda urbana e streetwear.">
+
+    <title>MODA DISTRICT | Streetwear</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- CABEÇALHO -->
+    <header class="header">
+
+        <a href="#inicio" class="logo">
+            MODA<span>DISTRICT</span>
+        </a>
+
+        <nav class="nav">
+            <a href="#inicio">Início</a>
+            <a href="#produto">Produto</a>
+            <a href="#sobre">Sobre</a>
+        </nav>
+
+        <button class="cart-button" id="cartButton">
+            SACOLA <span id="cartCount">0</span>
+        </button>
+
+    </header>
+
+    <main>
+
+        <!-- APRESENTAÇÃO -->
+        <section class="hero" id="inicio">
+
+            <div class="hero-content">
+
+                <p class="tag">NOVA COLEÇÃO • STREETWEAR</p>
+
+                <h1>
+                    SEU ESTILO.<br>
+                    <span>SUAS REGRAS.</span>
+                </h1>
+
+                <p class="hero-description">
+                    Vista sua personalidade. Descubra a nova geração
+                    da moda urbana com a MODA DISTRICT.
+                </p>
+
+                <a href="#produto" class="main-button">
+                    CONHECER PRODUTO ↗
+                </a>
+
+            </div>
+
+            <div class="hero-image">
+                <img
+                    src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=1000&q=85"
+                    alt="Moda streetwear"
+                >
+
+                <div class="image-label">
+                    DISTRICT / 001
+                </div>
+            </div>
+
+        </section>
+
+        <!-- BENEFÍCIOS -->
+        <section class="benefits">
+
+            <div>✦ ESTILO URBANO</div>
+            <div>✦ CONFORTO</div>
+            <div>✦ PERSONALIDADE</div>
+
+        </section>
+
+        <!-- PRODUTO -->
+        <section class="product-section" id="produto">
+
+            <div class="section-heading">
+
+                <p class="tag">DESTAQUE DA COLEÇÃO</p>
+
+                <h2>
+                    PEÇA EM <span>DESTAQUE.</span>
+                </h2>
+
+            </div>
+
+            <div class="product-card">
+
+                <div class="product-image">
+
+                    <span class="product-badge">
+                        DESTAQUE
+                    </span>
+
+                    <img
+                        src="https://images.unsplash.com/photo-1542272604-787c3835535d?auto=format&fit=crop&w=1000&q=85"
+                        alt="Calça de estilo urbano"
+                    >
+
+                </div>
+
+                <div class="product-info">
+
+                    <p class="product-category">
+                        MODA DISTRICT / STREETWEAR
+                    </p>
+
+                    <h3>CALÇA BALÃO</h3>
+
+                    <p class="product-description">
+                        Uma peça de estilo urbano, com modelagem ampla
+                        e visual marcante. Perfeita para compor looks
+                        autênticos e modernos.
+                    </p>
+
+                    <div class="price">
+                        <strong>R$ 129,90</strong>
+                        <span>Preço de lançamento</span>
+                    </div>
+
+                    <div class="size-area">
+
+                        <p>ESCOLHA SEU TAMANHO:</p>
+
+                        <div class="sizes">
+
+                            <button class="size-btn" data-size="P">P</button>
+                            <button class="size-btn" data-size="M">M</button>
+                            <button class="size-btn" data-size="G">G</button>
+                            <button class="size-btn" data-size="GG">GG</button>
+
+                        </div>
+
+                    </div>
+
+                    <button class="buy-button" id="addToCart">
+                        ADICIONAR À SACOLA +
+                    </button>
+
+                    <p class="secure-text">
+                        ✓ Atendimento pelo WhatsApp
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- SOBRE -->
+        <section class="about" id="sobre">
+
+            <p class="tag">NOSSA IDENTIDADE</p>
+
+            <h2>
+                MAIS QUE MODA.<br>
+                <span>UMA ATITUDE.</span>
+            </h2>
+
+            <p>
+                A MODA DISTRICT representa liberdade, autenticidade
+                e estilo. Nossa proposta é levar a moda urbana
+                para quem gosta de se expressar através do visual.
+            </p>
+
+        </section>
+
+        <!-- FINAL -->
+        <section class="cta">
+
+            <h2>
+                SEU PRÓXIMO LOOK<br>
+                COMEÇA AQUI.
+            </h2>
+
+            <a href="#produto" class="main-button">
+                COMPRAR AGORA ↗
+            </a>
+
+        </section>
+
+    </main>
+
+    <!-- RODAPÉ -->
+    <footer>
+
+        <a href="#inicio" class="logo">
+            MODA<span>DISTRICT</span>
+        </a>
+
+        <p>© 2026 MODA DISTRICT. Todos os direitos reservados.</p>
+
+        <p>STREETWEAR • ORIGINAL STYLE</p>
+
+    </footer>
+
+    <!-- SACOLA -->
+    <div class="cart-modal" id="cartModal">
+
+        <div class="cart-content">
+
+            <button class="close-cart" id="closeCart">×</button>
+
+            <h2>SUA SACOLA</h2>
+
+            <div id="cartItems">
+                Sua sacola está vazia.
+            </div>
+
+            <div class="cart-total">
+                Total:
+                <strong id="cartTotal">R$ 0,00</strong>
+            </div>
+
+            <button class="buy-button" id="checkout">
+                FINALIZAR PELO WHATSAPP
+            </button>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
